@@ -2,7 +2,7 @@
 
 | Name                              | Type    | Default   | Description                                                                                                                                |
 | --------------------------------- | ------- | --------- | -----------------------------------------------------------|
-|<img width=100/>|<img width=100/>|<img width=100/>|<img width=100/>|
+| :---         |     :---:      |          ---: | :---         | 
 | borderColor                       | string  | #334157   | Slice border color when not Selected, Color in hex format. |
 | borderColorHover                  | string  | #517197   | Slice border color when Selected, Color in hex format.     |
 | borderWidth                       | number  | 2         | Width of Slice Border, in pixel.                           |
