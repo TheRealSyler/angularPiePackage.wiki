@@ -1,4 +1,5 @@
-# Pie Options
+## Pie Options
+
 | Name                              | Type    | Default   | Description                                                                                                                                |
 | --------------------------------- | ------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | borderColor                       | string  | #334157   | Slice border color when not Selected, Color in hex format.                                                                                 |
