@@ -34,7 +34,7 @@
 # Pie Slice Options
 
 | Name       | Optional | Type       | Description                                                                                                                                                                                             |
-| ---------- | -------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| :---       | :---:    | :---:      | :---                                                                     | 
 | title      | No       | string     | Slice Title.                                                                                                                                                                                            |
 | func       | Yes      | string     | Function Name of the function that gets fired when this slice gets activated.expected format is 'example' or 'function.example' do NOT include parentheses. arguments are passed in the args parameter. |
 | args       | Yes      | any[ ]     | Function Arguments if the function that gets fired when this slice gets activated. expected format is ['arg1', 2, {arg: 3}]                                                                             |
@@ -44,20 +44,10 @@
 
 ### imgData Object
 | Name   | Optional | Type   | Description                                |
-| ------ | -------- | ------ | ------------------------------------------ |
+| :---   | :---:    | :---:  | :---                                       | 
 | src    | No       | string | Image Source                               |
 | left   | Yes      | number | Left position relative to Slice, in pixel. |
 | top    | Yes      | number | Top position relative to Slice, in pixel.  |
 | height | Yes      | number | Image height, in pixel.                    |
 | width  | Yes      | number | Image width, in pixel.                     |
 ---
-
-<style>
-table:nth-of-type(1) {
-    display:table;
-    width:100%;
-}
-table:nth-of-type(1) th:nth-of-type(2) {
-    width:10%;
-}
-</style>
