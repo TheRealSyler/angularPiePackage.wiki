@@ -1,3 +1,3 @@
 ## [Home](https://github.com/TheRealSyler/angularPiePackage/wiki)
 
-##  test2
+## [Options](https://github.com/TheRealSyler/angularPiePackage/wiki/Options)
