@@ -1,22 +1,22 @@
 ## Pie Options
 
 | Name                              | Type    | Default   | Description                                                                                                                                |
-| --------------------------------- | ------- | --------- | -------------------------------------------------------------------- |
+| --------------------------------- | ------- | --------- | -----------------------------------------------------------|
 | borderColor                       | string  | #334157   | Slice border color when not Selected, Color in hex format. |
 | borderColorHover                  | string  | #517197   | Slice border color when Selected, Color in hex format.     |
-| borderWidth                       | number  | 2         | Width of Slice Border, in pixel.                                                                                                           |
-| borderRadius                      | number  | 12        | Slice border Radius, in pixel.                                                                                                             |
-| color                             | string  | #151619   | Color when slice is Not active or Selected, Color in hex format.                                                                           |
-| colorHover                        | string  | #334157   | Color when slice is selected, Color in hex format.                                                                                         |
-| colorActive                       | string  | #5595ee   | Color when slice is Active, Color in hex format.                                                                                           |
-| circleBorderColor                 | string  | #151619   | Color if the inner circle border, Color in hex format.                                                                                     |
-| circleBackgroundColor             | string  | #00000000 | Color of the inner circle transparent by default, Color in hex format.                                                                     |
-| circleBorderWidth                 | number  | 2         | Width of the inner circle border, in pixel.                                                                                                |
-| oneActiveColor                    | boolean | true      | If true the border color will change to the active color (colorActive) when activated, Else the border color remains the same.             |
-| font                              | string  | Verdana   | Font family of slice title.                                                                                                                |
-| fontSize                          | string  | 1         | Font size of slice title, in rem.                                                                                                          |
-| size                              | number  | 180       | Size of slice container, in pixel                                                                                                          |
-| circleSize                        | number  | 80        | Size of the inner circle in, in pixel.                                                                                                     |
+| borderWidth                       | number  | 2         | Width of Slice Border, in pixel.                           |
+| borderRadius                      | number  | 12        | Slice border Radius, in pixel.                             |
+| color                             | string  | #151619   | Color when slice is Not active or Selected, Color in hex format.|
+| colorHover                        | string  | #334157   | Color when slice is selected, Color in hex format.         |
+| colorActive                       | string  | #5595ee   | Color when slice is Active, Color in hex format.           |
+| circleBorderColor                 | string  | #151619   | Color if the inner circle border, Color in hex format.     |
+| circleBackgroundColor             | string  | #00000000 | Color of the inner circle transparent by default, Color in hex format.|
+| circleBorderWidth                 | number  | 2         | Width of the inner circle border, in pixel.                |
+| oneActiveColor                    | boolean | true      | If true the border color will change to the active color (colorActive) when activated, Else the border color remains the same.   |
+| font                              | string  | Verdana   | Font family of slice title.                                |
+| fontSize                          | string  | 1         | Font size of slice title, in rem.                          |
+| size                              | number  | 180       | Size of slice container, in pixel                          |
+| circleSize                        | number  | 80        | Size of the inner circle in, in pixel.                     |
 | sliceX                            | number  | 100       | Slice width in pixel.                                                                                                                      |
 | sliceY                            | number  | 24        | Slice height in pixel.                                                                                                                     |
 | hideDelay                         | number  | 200       | Time the menu stays open after activation, in milliseconds.                                                                                |
