@@ -2,8 +2,8 @@
 
 | Name                              | Type    | Default   | Description                                                                                                                                |
 | --------------------------------- | ------- | --------- | -------------------------------------------------------------------- |
-| borderColor                       | string  | #334157   | Slice border color when not Selected, Color in hex format.                                                                                 |
-| borderColorHover                  | string  | #517197   | Slice border color when Selected, Color in hex format.                                                                                     |
+| borderColor                       | string  | #334157   | Slice border color when not Selected, Color in hex format. |
+| borderColorHover                  | string  | #517197   | Slice border color when Selected, Color in hex format.     |
 | borderWidth                       | number  | 2         | Width of Slice Border, in pixel.                                                                                                           |
 | borderRadius                      | number  | 12        | Slice border Radius, in pixel.                                                                                                             |
 | color                             | string  | #151619   | Color when slice is Not active or Selected, Color in hex format.                                                                           |
