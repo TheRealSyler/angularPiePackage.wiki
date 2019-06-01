@@ -14,6 +14,7 @@
 | circleBorderWidth                 | number  | 2         | Width of the inner circle border, in pixel.                |
 | oneActiveColor                    | boolean | true      | If true the border color will change to the active color (colorActive) when activated, Else the border color remains the same.   |
 | font                              | string  | Verdana   | Font family of slice title.                                |
+| fontColor                         | string  | #eee      | Font Color of slice title.                                                                                                                 |
 | fontSize                          | string  | 1         | Font size of slice title, in rem.                          |
 | size                              | number  | 180       | Size of slice container, in pixel                          |
 | circleSize                        | number  | 80        | Size of the inner circle in, in pixel.                     |
